@@ -8,6 +8,15 @@
   const btn = $('#enviar');
   const alerta = $('#alerta');
 
+  // Inscrições encerradas: troca o formulário pelo aviso
+  if (window.CORRIDA_CONFIG && window.CORRIDA_CONFIG.INSCRICOES_ABERTAS === false) {
+    $('#etapa-form').hidden = true;
+    $('#etapa-fechada').hidden = false;
+    return;
+  } else {
+    $('#cta').firstChild.textContent = 'Quero me inscrever';
+  }
+
   if (window.CorridaAPI.DEMO) {
     const a = document.createElement('div');
     a.className = 'demo-aviso';

@@ -230,3 +230,9 @@ form { margin-top: 22px; display: grid; gap: 18px; }
   .form-secao { padding: 70px 0; }
   .form-caixa h2 { font-size: 52px; }
 }
+
+.fechada { text-align: center; }
+.fechada > .selo { margin-bottom: 10px; }
+.fechada h2 { font-size: 40px; }
+.fechada .intro { margin-top: 10px; }
+@media (min-width: 900px) { .fechada h2 { font-size: 52px; } }
